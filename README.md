@@ -1,6 +1,4 @@
 
-# Hi there, I'm Iqra Solangi 👋
-
 <div align="center">
 
 ![Name Banner](https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=IQRA+SOLANGI)
