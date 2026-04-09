@@ -57,38 +57,6 @@
 
 ---
 
-## 📂 Featured Projects
-
-> *Projects coming soon! I'm actively building my portfolio.*
-
-### 🔍 [Project 1 Name](https://github.com/yourusername/project1)
-> Brief description of the project — what data, what problem, what insight.
-- **Tools used:** Python, Pandas, Matplotlib
-- **Dataset:** [Dataset source]
-- **Key Finding:** [One interesting insight]
-
-### 📈 [Project 2 Name](https://github.com/yourusername/project2)
-> Brief description of the project.
-- **Tools used:** Python, Scikit-learn, Seaborn
-- **Dataset:** [Dataset source]
-- **Key Finding:** [One interesting insight]
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 
 ## 🤝 Connect With Me
 
