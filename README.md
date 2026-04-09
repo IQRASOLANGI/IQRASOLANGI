@@ -16,8 +16,8 @@
 - 🌱 Currently learning **Python, Pandas, NumPy, and Machine Learning fundamentals**
 - 📊 Exploring **data visualization** with Matplotlib & Seaborn
 - 🎯 Goal: Build real-world projects and contribute to open source
-- 📍 Based in **[Your City, Country]**
-- 📫 Reach me at: **[your.email@example.com]**
+- 📍 Based in **[Pakistan]**
+- 📫 Reach me at: **[iqrasolangi270@gmail.com]**
 
 ---
 
