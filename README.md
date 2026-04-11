@@ -10,7 +10,7 @@
 
 ## 🙋‍♂️ About Me
 
-- 🎓 I'm a **Data Science Beginner** passionate about turning raw data into actionable insights
+- 🎓 I'm a **Data Science Engineer** passionate about turning raw data into actionable insights
 - 🌱 Currently learning **Python, Pandas, NumPy, and Machine Learning fundamentals**
 - 📊 Exploring **data visualization** with Matplotlib & Seaborn
 - 🎯 Goal: Build real-world projects and contribute to open source
